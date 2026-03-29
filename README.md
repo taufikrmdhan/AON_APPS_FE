@@ -1,6 +1,6 @@
 # 🖥️ AON APPS - Frontend (React + Vite)
 
-Bagian ini berisi kode sumber antarmuka pengguna (UI) untuk aplikasi penjualan Ido. Dibangun dengan fokus pada kecepatan performa dan pengalaman pengguna yang interaktif.
+Bagian ini berisi kode sumber antarmuka pengguna (UI) untuk aplikasi penjualan AON Group. Dibangun dengan fokus pada kecepatan performa dan pengalaman pengguna yang interaktif.
 
 ## 🛠️ Tech Stack
 
